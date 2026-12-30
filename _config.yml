@@ -1,0 +1,95 @@
+title: Bloomington Amateur Radio Club
+author: K9DIY - Bloomington, Indiana
+
+navbar-links:
+  Calendar: "/calendar/"
+  Contact: "/contact/"
+
+avatar: /assets/img/K9DIY.png
+title-img: /assets/img/K9DIY.png
+
+
+social-network-links:
+  email: "contact@bloomingtonradio.club"
+  rss: true
+
+
+rss-description: Amateur Radio Club at Indiana University - K9IU, Bloomington, Indiana
+
+share-links-active:
+  twitter: false
+  facebook: true
+  linkedin: false
+  vk: false
+
+url-pretty: "bloomingtonradio.net"
+
+title-on-all-pages: true
+
+excerpt_length: 50
+
+feed_show_excerpt: false
+
+feed_show_tags: true
+
+post_search: true
+
+edit_page_button: true
+
+navbar-var-length: false
+
+page-col: "#FFFFFF"
+text-col: "#404040"
+link-col: "#008AFF"
+hover-col: "#0085A1"
+navbar-col: "#EAEAEA"
+navbar-text-col: "#404040"
+navbar-border-col: "#DDDDDD"
+footer-col: "#EAEAEA"
+footer-text-col: "#777777"
+footer-link-col: "#404040"
+footer-hover-col: "#0085A1"
+
+date_format: "%B %-d, %Y"
+timezone: "America/Indiana/Indianapolis"
+markdown: kramdown
+highlighter: rouge
+permalink: /:year-:month-:day-:title/
+paginate: 5
+
+kramdown:
+  input: GFM
+
+include:
+  - _pages
+
+defaults:
+  -
+    scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      comments: false
+      social-share: true
+  -
+    scope:
+      path: "_pages"
+      type: "pages"
+    values:
+      layout: "page"
+
+exclude:
+  - CHANGELOG.md
+  - CNAME
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - screenshot.png
+  - docs/
+
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+
