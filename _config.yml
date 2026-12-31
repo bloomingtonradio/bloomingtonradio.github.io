@@ -1,6 +1,6 @@
 title: Bloomington Amateur Radio Club
 author: K9DIY - Bloomington, Indiana
-minimal_mistakes_skin    : "dark"
+minimal_mistakes_skin: "dark"
 
 navbar-links:
   Calendar: "/calendar/"
@@ -15,7 +15,7 @@ social-network-links:
   rss: true
 
 
-rss-description: Amateur Radio Club at Indiana University - K9IU, Bloomington, Indiana
+rss-description: "Bloomington Amateur Radio Club"
 
 share-links-active:
   twitter: false
