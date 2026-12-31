@@ -1,5 +1,6 @@
 title: Bloomington Amateur Radio Club
 author: K9DIY - Bloomington, Indiana
+minimal_mistakes_skin    : "dark"
 
 navbar-links:
   Calendar: "/calendar/"
