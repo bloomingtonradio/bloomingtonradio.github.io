@@ -7,6 +7,12 @@ permalink: /calendar/
 
 # Club Calendar 2027
 
+<div style="position: relative; padding-bottom: 75%; height: 0; overflow: hidden;">
+  <iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&showPrint=0&mode=AGENDA&src=ZWU1ZTJjMDk4ODRiMDBhNmJiNWNiNjBkYTU0NDQ0M2E1ZWE5OWI2N2FkZGE5MjY3MmE4YjI2NjIzNzg4Njc2M0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%237986cb" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;">
+  </iframe>
+</div>
+
 ## January 8th, 2027 – 7pm – BARC General Membership Meeting, First United Church, 2320 E Third St, Bloomington
 
 We’ll be honored by special guest Troy Harding, have a business meeting, and a POTA and Winter Field Day roundup.
